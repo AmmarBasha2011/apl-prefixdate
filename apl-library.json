@@ -1,0 +1,20 @@
+{
+  "name": "prefixdate",
+  "package": "prefixdate",
+  "version": "1.0.0",
+  "title": "مكتبة prefixdate — مكتبة prefixdate للغة APL للغة APL",
+  "description": "مكتبة prefixdate للغة APL. كلمات عربية للغة APL تلف حزمة prefixdate.",
+  "entry": "prefixdate_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "prefixdate"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "prefixdate"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-prefixdate"
+}
