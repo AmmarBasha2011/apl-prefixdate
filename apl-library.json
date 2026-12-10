@@ -3,7 +3,7 @@
  "package": "prefixdate",
  "version": "1.0.0",
  "title": "مكتبة prefixdate للغة APL",
- "description": "مكتبة prefixdate للغة APL. كلمات عربية للغة APL تلف حزمة prefixdate.",
+ "description": "تحليل التواريخ بدقّات متفاوتة بأسماء عربية: الصيغ والبادئات والتحقق.",
  "entry": "prefixdate_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
